@@ -1,0 +1,177 @@
+{
+  "logo": {
+    "src": "/images/sany/logo.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/sany_aceh_tour_blue.png",
+    "bytes": 5058,
+    "width": 260,
+    "height": 28
+  },
+  "hero": {
+    "src": "/images/sany/hero.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Masjid-Raya-Baiturrahman.jpeg",
+    "bytes": 221466,
+    "width": 1600,
+    "height": 1200
+  },
+  "banda": {
+    "src": "/images/sany/banda.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Museum-Aceh_Rumoh-Aceh-768x354.jpeg",
+    "bytes": 43212,
+    "width": 768,
+    "height": 354
+  },
+  "kapal": {
+    "src": "/images/sany/kapal.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Kapal-diatas-Rumah-768x576.jpeg",
+    "bytes": 73888,
+    "width": 768,
+    "height": 576
+  },
+  "sabang": {
+    "src": "/images/sany/sabang.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Sabang_Pantai-Ujong-Kareung_473.jpg",
+    "bytes": 90156,
+    "width": 768,
+    "height": 473
+  },
+  "takengon": {
+    "src": "/images/sany/takengon.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/IMG_20231021_Burtelege-768x432.jpg",
+    "bytes": 81242,
+    "width": 768,
+    "height": 432
+  },
+  "museum": {
+    "src": "/images/sany/museum.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Museum-Tsunami_3-768x1024.jpeg",
+    "bytes": 138402,
+    "width": 768,
+    "height": 1024
+  },
+  "rental1": {
+    "src": "/images/sany/rental1.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/car_rental_1.png",
+    "bytes": 42638,
+    "width": 500,
+    "height": 500
+  },
+  "rental2": {
+    "src": "/images/sany/rental2.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/car_rental_2.png",
+    "bytes": 36784,
+    "width": 521,
+    "height": 500
+  },
+  "dolphin": {
+    "src": "/images/sany/dolphin.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2025/04/Dolphin-768x484.jpg",
+    "bytes": 28200,
+    "width": 768,
+    "height": 484
+  },
+  "articlePrice": {
+    "src": "/images/sany/articlePrice.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2025/04/harga-pakej-trip-murah-aceh-min.jpg",
+    "bytes": 64284,
+    "width": 600,
+    "height": 400
+  },
+  "articleSabang": {
+    "src": "/images/sany/articleSabang.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2025/04/informasi-trip-aceh-pulau-sabang-min.jpg",
+    "bytes": 42902,
+    "width": 600,
+    "height": 400
+  },
+  "gallery1": {
+    "src": "/images/sany/gallery1.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2025/03/sany-aceh-tour-gallery-5-min.jpeg",
+    "bytes": 81352,
+    "width": 1000,
+    "height": 500
+  },
+  "gallery2": {
+    "src": "/images/sany/gallery2.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2025/03/sany-aceh-tour-gallery-6-min.jpeg",
+    "bytes": 71816,
+    "width": 1000,
+    "height": 564
+  },
+  "gallery3": {
+    "src": "/images/sany/gallery3.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.37.jpeg",
+    "bytes": 98368,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery4": {
+    "src": "/images/sany/gallery4.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.56.jpeg",
+    "bytes": 149002,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery5": {
+    "src": "/images/sany/gallery5.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Masjid-Lampuuk.jpeg",
+    "bytes": 170442,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery6": {
+    "src": "/images/sany/gallery6.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/10/Kubah-Masjid-Gurah_2.jpeg",
+    "bytes": 126118,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery7": {
+    "src": "/images/sany/gallery7.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.36.jpeg",
+    "bytes": 212898,
+    "width": 1000,
+    "height": 1333
+  },
+  "gallery8": {
+    "src": "/images/sany/gallery8.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.35.jpeg",
+    "bytes": 170664,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery9": {
+    "src": "/images/sany/gallery9.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.34.jpeg",
+    "bytes": 167780,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery10": {
+    "src": "/images/sany/gallery10.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.34-1.jpeg",
+    "bytes": 282156,
+    "width": 1000,
+    "height": 1333
+  },
+  "gallery11": {
+    "src": "/images/sany/gallery11.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.34.31.jpeg",
+    "bytes": 192710,
+    "width": 1000,
+    "height": 750
+  },
+  "gallery12": {
+    "src": "/images/sany/gallery12.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-06-at-11.35.01.jpeg",
+    "bytes": 175262,
+    "width": 1000,
+    "height": 750
+  },
+  "favicon": {
+    "src": "/images/sany/favicon.webp",
+    "sourceUrl": "https://sanyacehtour.com/wp-content/uploads/2026/01/logo-sany-aceh-tour-150x150.png",
+    "bytes": 4176,
+    "width": 150,
+    "height": 150
+  }
+}
